@@ -10,6 +10,10 @@ Just a collection of links to help with development for now.
 
 # TODO
 
+## Performance
+
+Looks like lighthttpd is still the fastest thing going. Dnsmasq combines a dhcp server with dns and has a low footprint. There was no option for dig or nslookup in the default raspbian OS so I had to add it to the script. 
+
 ## Wireless
 The hostAPD is going to have to be set to a static channel for the mesh stuff to work which means we are going to need some sort of default. Probably channel 11 and we'll need to add it to the configuration script. Maybe we can get the nodes to cycle channels looking for a particular SSID and matching it or authenticating somehow. We'll start with a static channel for stage 1 and leave that in as a possible improvement for the later stages I think.
 

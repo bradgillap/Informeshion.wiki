@@ -10,7 +10,7 @@ Just a collection of links to help with development for now.
 
 # TODO
 
-Pushing mobile limits.
+##Pushing mobile limits.
 
 We should be offering some sort instant messaging app for android and iphone. I'm pretty sure hackmods still has an app store license. I may make him dust off his mac.Webpage messaging is nice but it would be pretty cool to offer device specific apps to keep the conversation going. Maybe it could be linked with mariadb or a lighter version of sql to keep the people on the webpage involved in the conversation as well. Just so long as the mobile apps aren't wrappers.
 

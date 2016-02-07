@@ -6,7 +6,7 @@ Just a collection of links to help with development for now.
 * https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Whiptail
 * http://manpages.ubuntu.com/manpages/wily/man1/whiptail.1.html
 * https://wiki.debian.org/HowTo/dnsmasq
-
+* https://wiki.debian.org/FreedomBox
 # TODO
 
 ## Wireless

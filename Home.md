@@ -2,10 +2,10 @@
 Just a collection of links to help with development for now.
 
 * https://wiki.debian.org/HowTo/ChangeHostname
-* https://wiki.debian.org/DHCP_Server
 * https://wireless.wiki.kernel.org/en/users/documentation/hostapd#wireless_interface
 * https://en.wikibooks.org/wiki/Bash_Shell_Scripting/Whiptail
 * http://manpages.ubuntu.com/manpages/wily/man1/whiptail.1.html
+* https://wiki.debian.org/HowTo/dnsmasq
 
 # TODO
 

@@ -8,6 +8,7 @@ Just a collection of links to help with development for now.
 * https://wiki.debian.org/HowTo/dnsmasq
 * https://wiki.debian.org/FreedomBox
 * https://unhosted.org/
+* http://mysqltuner.com/
 
 # TODO
 
@@ -28,3 +29,6 @@ The hostAPD is going to have to be set to a static channel for the mesh stuff to
 
 ## A.P Monitoring
 The server should have some sort of passive network monitoring easy to output to an lcd screen through GPIO pins. Maybe a guestimate on how close A.P's are so the user can take a quick glance and get a better position. 
+
+## Database
+After reviewing postgresql, mysql, mariadb, and percona. It is my opinion _(bradgillap)_ that mysql would be the most beneficial and here's why. Mysql can be setup to have a very small memory footprint. It is faster to serve pages. Postgresql is great for adhering to standards and offering more security. Flexibility is important to this project in this phase though and holding on to as much performance as we can on these small devices. 

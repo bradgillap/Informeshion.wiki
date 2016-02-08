@@ -10,6 +10,7 @@ Just a collection of links to help with development for now.
 * https://unhosted.org/
 * http://mysqltuner.com/
 * http://battlemesh.org/
+* http://www.makeuseof.com/tag/extend-life-raspberry-pis-sd-card/
 
 # TODO
 

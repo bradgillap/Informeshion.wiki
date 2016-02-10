@@ -12,6 +12,7 @@ Just a collection of links to help with development for now.
 * http://battlemesh.org/
 * http://www.makeuseof.com/tag/extend-life-raspberry-pis-sd-card/
 * http://www.olsr.org/mediawiki/index.php/OLSR_network_deployments
+* https://www.raspbian.org/RaspberryPiSDPerformance
 
 # TODO
 

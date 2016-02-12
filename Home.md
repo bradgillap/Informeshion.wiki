@@ -13,6 +13,7 @@ Just a collection of links to help with development for now.
 * http://www.makeuseof.com/tag/extend-life-raspberry-pis-sd-card/
 * http://www.olsr.org/mediawiki/index.php/OLSR_network_deployments
 * https://www.raspbian.org/RaspberryPiSDPerformance
+* https://www.howtoforge.com/tutorial/installing-lighttpd-with-php-fpm-and-mysql-on-ubuntu-15-04/
 
 # TODO
 
